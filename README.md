@@ -11,7 +11,7 @@
     <img src="./assets/mygmail.png" height="42" alt="Email"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/_mihir.h" target="_blank">
+  <a href="https://www.instagram.com/mihirbee27" target="_blank">
     <img src="./assets/myinstagram.png" height="42" alt="Instagram"/>
   </a>
 </p>
