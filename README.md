@@ -137,7 +137,7 @@ Secure MERN notes app for KIIT students — Google OAuth domain-locked, real-tim
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mihirrajwow&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages"/>
-  &nbsp;
+  &nbsp;&nbsp;
   <img src="https://github-readme-stats.vercel.app/api?username=mihirrajwow&show_icons=true&locale=en&theme=radical" alt="GitHub Stats"/>
 </p>
 
